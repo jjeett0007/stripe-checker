@@ -1,3 +1,5 @@
 *.txt
 *.exe
 *.cfg
+config.bat
+node_modules
