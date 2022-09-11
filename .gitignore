@@ -3,3 +3,5 @@
 *.cfg
 myconfig.yaml
 scripts
+config.bat
+node_modules
